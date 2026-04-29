@@ -1,0 +1,75 @@
+/* connexion.css */
+
+/* Centrer le formulaire */
+form {
+    max-width: 380px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #1c1c2d;
+    border-radius: 10px;
+    box-shadow: 0 0 12px #1877f2cc;
+}
+
+/* Labels */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    color: #dce6fa;
+    font-weight: 600;
+}
+
+/* Inputs */
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #555;
+    background-color: #2b2b44;
+    color: #e6e9ff;
+    font-size: 15px;
+    transition: border-color 0.3s ease;
+}
+
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+    border-color: #1866f2;
+    outline: none;
+}
+.password-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.show-password-icon {
+    width: 42px;
+    height: 42px;
+}
+.show-password-button {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    margin-bottom: 12px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15%;
+
+}
+/* Bouton */
+form button {
+    width: 100%;
+    background-color: #1866f2;
+    border: none;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #124db8;
+}

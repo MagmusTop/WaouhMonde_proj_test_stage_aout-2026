@@ -1,0 +1,79 @@
+/* inscription.css */
+
+/* Centrer le formulaire */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #1e1e2f; /* un bleu nuit gaming */
+    border-radius: 10px;
+    box-shadow: 0 0 15px #1877f2aa; /* ombre bleue */
+}
+
+/* Labels */
+form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ffffffcc; /* blanc un peu transparent */
+    font-weight: 600;
+}
+
+/* Inputs */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #2a2a40;
+    color: #fff;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus {
+    border-color: #1877f2;
+    outline: none;
+}
+
+.password-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.show-password-icon {
+    width: 42px;
+    height: 42px;
+}
+.show-password-button {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    margin-bottom: 12px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15%;
+
+}
+
+/* Bouton */
+form button {
+    width: 100%;
+    background-color: #1877f2;
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #145dbf;
+}
